@@ -1,0 +1,14 @@
+name: Wassup
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  wassup:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'wassup?'
